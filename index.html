@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Srujan Reddy | AI & Data Science Student</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Portfolio of Srujan Reddy — AI & Data Science student at KL University working on ML, DBMS, and development projects." />
+  <style>
+    :root {
+      --bg: #0b0f14;
+      --card: #111823;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --primary: #3b82f6;
+      --border: #1f2937;
+      --accent: #22d3ee;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(11,15,20,0.85);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 0;
+    }
+    .logo {
+      font-weight: 700; font-size: 1.1rem; color: var(--text); text-decoration: none;
+    }
+    .nav-links {
+      display: flex; gap: 18px; list-style: none; margin: 0; padding: 0;
+    }
+    .nav-links a {
+      color: var(--muted); text-decoration: none; font-size: 0.95rem;
+    }
+    .nav-links a:hover { color: var(--text); }
+
+    .hero {
+      padding: 80px 0 60px;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 2.2rem; margin: 0 0 8px; line-height: 1.2;
+    }
+    .subtitle {
+      color: var(--muted); margin: 0 0 26px; font-size: 1.05rem;
+    }
+    .cta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+    .btn {
+      display: inline-block; padding: 10px 16px; border-radius: 8px;
+      text-decoration: none; font-weight: 600; font-size: 0.95rem;
+      border: 1px solid transparent;
+    }
+    .btn.primary {
+      background: var(--primary); color: #fff;
+    }
+    .btn.secondary {
+      background: transparent; color: var(--text); border-color: var(--border);
+    }
+
+    section { padding: 56px 0; }
+    h2 {
+      font-size: 1.6rem; margin: 0 0 10px;
+    }
+    .section-intro {
+      color: var(--muted); margin: 0 0 26px; max-width: 720px;
+    }
+
+    .quick-links {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px; margin-top: 24px;
+    }
+    .link-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 16px; text-decoration: none; color: var(--text);
+    }
+    .link-card h3 { margin: 0 0 6px; font-size: 1.1rem; }
+    .link-card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+
+    footer {
+      border-top: 1px solid var(--border); padding: 22px 0; color: var(--muted);
+      font-size: 0.9rem; text-align: center;
+    }
+
+    @media (max-width: 720px) {
+      .hero h1 { font-size: 1.6rem; }
+      .nav-links { gap: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav class="nav">
+        <a href="index.html" class="logo">Srujan Reddy</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="hero">
+        <h1>AI & Data Science student at KL University</h1>
+        <p class="subtitle">Building ML models, data pipelines, and full‑stack apps</p>
+        <div class="cta">
+          <a href="projects.html" class="btn primary">View Projects</a>
+          <a href="contact.html" class="btn secondary">Contact Me</a>
+        </div>
+
+        <h2 style="margin-top: 40px;">Explore</h2>
+        <p class="section-intro" style="margin-left: auto; margin-right: auto;">
+          Navigate to different sections of my portfolio.
+        </p>
+        <div class="quick-links">
+          <a href="projects.html" class="link-card">
+            <h3>Projects</h3>
+            <p>ML, data, and development projects with details and links.</p>
+          </a>
+          <a href="about.html" class="link-card">
+            <h3>About</h3>
+            <p>My background, focus areas, and skills.</p>
+          </a>
+          <a href="contact.html" class="link-card">
+            <h3>Contact</h3>
+            <p>Email, LinkedIn, and GitHub.</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Srujan Reddy. Built with HTML & CSS.</p>
+    </div>
+  </footer>
+</body>
+</html>

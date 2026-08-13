@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>About | Srujan Reddy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root {
+      --bg: #0b0f14;
+      --card: #111823;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --primary: #3b82f6;
+      --border: #1f2937;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(11,15,20,0.85);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 0;
+    }
+    .logo {
+      font-weight: 700; font-size: 1.1rem; color: var(--text); text-decoration: none;
+    }
+    .nav-links {
+      display: flex; gap: 18px; list-style: none; margin: 0; padding: 0;
+    }
+    .nav-links a {
+      color: var(--muted); text-decoration: none; font-size: 0.95rem;
+    }
+    .nav-links a:hover { color: var(--text); }
+
+    section { padding: 56px 0; }
+    section.alt { background: #0d121a; }
+    h2 {
+      font-size: 1.6rem; margin: 0 0 10px;
+    }
+    .section-intro {
+      color: var(--muted); margin: 0 0 26px; max-width: 720px;
+    }
+
+    .about-grid {
+      display: grid; grid-template-columns: 1.2fr 1fr; gap: 26px;
+    }
+    .about-text p { margin: 0 0 12px; color: var(--muted); }
+    .skills h3 { margin: 0 0 10px; font-size: 1.1rem; }
+    .skill-list { list-style: none; padding: 0; margin: 0; }
+    .skill-list li { margin: 0 0 8px; color: var(--muted); }
+
+    footer {
+      border-top: 1px solid var(--border); padding: 22px 0; color: var(--muted);
+      font-size: 0.9rem; text-align: center;
+    }
+
+    @media (max-width: 720px) {
+      .about-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav class="nav">
+        <a href="index.html" class="logo">Srujan Reddy</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="alt">
+      <div class="container">
+        <h2>About</h2>
+        <p class="section-intro">
+          Background, focus areas, and technical skills.
+        </p>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I’m Srujan Reddy, a B.Tech student in Artificial Intelligence & Data Science at KL University. I focus on machine learning, database management systems, and software development.
+            </p>
+            <p>
+              I enjoy building end‑to‑end projects—from data cleaning and modeling to deploying APIs and dashboards—and I’m looking for internships and projects in AI/ML and data engineering.
+            </p>
+          </div>
+          <div class="skills">
+            <h3>Skills</h3>
+            <ul class="skill-list">
+              <li><strong>ML/Data:</strong> Python, scikit-learn, pandas, NumPy, basic SQL</li>
+              <li><strong>DBMS:</strong> SQL (MySQL/PostgreSQL), schema design, queries</li>
+              <li><strong>Dev:</strong> Git/GitHub, REST APIs (FastAPI/Flask), basic frontend (HTML/CSS/JS)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Srujan Reddy. Built with HTML & CSS.</p>
+    </div>
+  </footer>
+</body>
+</html>
